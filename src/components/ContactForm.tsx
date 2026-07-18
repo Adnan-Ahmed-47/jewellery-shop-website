@@ -14,7 +14,7 @@ export default function ContactForm() {
     const text =
       `Hello Siraj Jewellers,\n\nName: ${name}\nPhone: ${phone}\n\n${message}`;
     setShowNote(true);
-    const url = `https://wa.me/919010776073?text=${encodeURIComponent(text)}`;
+    const url = `https://wa.me/919948356838?text=${encodeURIComponent(text)}`;
     window.open(url, "_blank", "noopener,noreferrer");
   }
 

@@ -64,7 +64,7 @@ export default function Header() {
           ))}
         </ul>
         <a
-          href="https://wa.me/919010776073"
+          href="https://wa.me/919948356838"
           className="nav-whatsapp"
           target="_blank"
           rel="noopener noreferrer"

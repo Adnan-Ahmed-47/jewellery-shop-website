@@ -59,7 +59,7 @@ export default function Hero() {
             Explore Collection
           </a>
           <a
-            href="https://wa.me/919010776073"
+            href="https://wa.me/919948356838"
             className="btn btn-outline"
             target="_blank"
             rel="noopener noreferrer"

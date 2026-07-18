@@ -9,40 +9,40 @@ import SiteFooter from "@/components/SiteFooter";
 
 const GALLERY_ITEMS: GalleryItem[] = [
   {
-    thumb: "https://images.unsplash.com/photo-1617038260897-41a1f704a527?w=600&q=85",
-    full: "https://images.unsplash.com/photo-1617038260897-41a1f704a527?w=1200&q=90",
+    thumb: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600&q=85",
+    full: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=1200&q=90",
     alt: "Gold necklace display",
     ariaLabel: "Open gold necklace image in lightbox",
   },
   {
-    thumb: "https://images.unsplash.com/photo-1599643478518-a784e5f4a538?w=600&q=85",
-    full: "https://images.unsplash.com/photo-1599643478518-a784e5f4a538?w=1200&q=90",
-    alt: "Elegant rings",
-    ariaLabel: "Open rings image in lightbox",
+    thumb: "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=600&q=85",
+    full: "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=1200&q=90",
+    alt: "Elegant pearl earrings",
+    ariaLabel: "Open pearl earrings image in lightbox",
   },
   {
     thumb: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=85",
     full: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=1200&q=90",
-    alt: "Luxury bangles",
-    ariaLabel: "Open bangles image in lightbox",
+    alt: "Diamond engagement ring",
+    ariaLabel: "Open diamond ring image in lightbox",
   },
   {
-    thumb: "https://images.unsplash.com/photo-1611955167811-4711904bb5f0?w=600&q=85",
-    full: "https://images.unsplash.com/photo-1611955167811-4711904bb5f0?w=1200&q=90",
-    alt: "Diamond and gold jewellery",
-    ariaLabel: "Open diamond jewellery image in lightbox",
+    thumb: "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600&q=85",
+    full: "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=1200&q=90",
+    alt: "Gold hoop earrings",
+    ariaLabel: "Open gold earrings image in lightbox",
   },
   {
-    thumb: "https://images.unsplash.com/photo-1601121141461-9d6647bca3ed?w=600&q=85",
-    full: "https://images.unsplash.com/photo-1601121141461-9d6647bca3ed?w=1200&q=90",
-    alt: "Traditional gold set",
-    ariaLabel: "Open traditional gold set image in lightbox",
+    thumb: "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=600&q=85",
+    full: "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=1200&q=90",
+    alt: "Gold jewellery set",
+    ariaLabel: "Open gold jewellery set image in lightbox",
   },
   {
-    thumb: "https://images.unsplash.com/photo-1573408301185-9144fe634ad0?w=600&q=85",
-    full: "https://images.unsplash.com/photo-1573408301185-9144fe634ad0?w=1200&q=90",
-    alt: "Jewellery boutique",
-    ariaLabel: "Open boutique interior image in lightbox",
+    thumb: "https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?w=600&q=85",
+    full: "https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?w=1200&q=90",
+    alt: "Luxury jewellery arrangement",
+    ariaLabel: "Open luxury jewellery image in lightbox",
   },
 ];
 
@@ -59,7 +59,7 @@ export default function Home() {
           <div className="container about-grid">
             <div className="about-media reveal-item">
               <Image
-                src="https://images.unsplash.com/photo-1573408301185-9144fe634ad0?w=900&q=85"
+                src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=900&q=85"
                 alt="Luxury jewellery showroom interior"
                 width={900}
                 height={1100}
@@ -197,7 +197,7 @@ export default function Home() {
                   enquire on WhatsApp for this season’s curated offers.
                 </p>
                 <a
-                  href="https://wa.me/919010776073?text=Hello%2C%20I%27d%20like%20to%20know%20more%20about%20your%20festive%20and%20bridal%20offers."
+                  href="https://wa.me/919948356838?text=Hello%2C%20I%27d%20like%20to%20know%20more%20about%20your%20festive%20and%20bridal%20offers."
                   className="btn btn-primary btn-on-dark"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -334,19 +334,22 @@ export default function Home() {
               <span className="section-eyebrow">Visit Us</span>
               <h2 className="section-title">Contact</h2>
               <address className="contact-address">
-                Jamia Masjid, New Mallepally, Hyderabad, Mallepally Masjid Main Road, Nampally,
-                Hyderabad-500001, Telangana
+                <a
+                  href="https://maps.app.goo.gl/AamRrsaRcKKE78qp8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Siraj Jewellers, Jamia Masjid, 11-3-713/2, Bazar Ghat, New Mallepally, Hyderabad,
+                  Telangana 500001
+                </a>
               </address>
               <p className="contact-line">
-                <a href="tel:+919010776073">+91 90107 76073</a>
-              </p>
-              <p className="contact-line">
-                <a href="mailto:mdadnaan147@gmail.com">mdadnaan147@gmail.com</a>
+                <a href="tel:+919948356838">+91 99483 56838</a>
               </p>
               <div className="map-wrap">
                 <iframe
-                  title="Siraj Jewellers — Mallepally Masjid Main Road, Nampally, Hyderabad"
-                  src="https://www.google.com/maps?q=Jamia+Masjid+New+Mallepally+Mallepally+Masjid+Main+Road+Nampally+Hyderabad+500001+Telangana&output=embed"
+                  title="Siraj Jewellers — Bazar Ghat, New Mallepally, Hyderabad"
+                  src="https://www.google.com/maps?q=Siraj+Jewellers,+Jamia+Masjid,+11-3-713/2,+Bazar+Ghat,+New+Mallepally,+Hyderabad,+Telangana+500001&output=embed"
                   width={600}
                   height={320}
                   style={{ border: 0 }}

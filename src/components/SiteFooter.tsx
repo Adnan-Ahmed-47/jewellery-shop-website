@@ -41,7 +41,7 @@ export default function SiteFooter() {
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
               <FacebookIcon />
             </a>
-            <a href="https://wa.me/919010776073" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <a href="https://wa.me/919948356838" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
               <WhatsAppIcon />
             </a>
           </div>
